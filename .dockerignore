@@ -1,0 +1,16 @@
+.git
+.gitignore
+.env
+.env.*
+!.env.example
+node_modules
+frontend/node_modules
+dist
+coverage
+.venv
+__pycache__
+.pytest_cache
+.ruff_cache
+data
+*.db
+*.sqlite3
